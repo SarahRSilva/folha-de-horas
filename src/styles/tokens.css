@@ -1,0 +1,53 @@
+/*
+ * Índice Cívico — tokens smt-* como fonte única de verdade.
+ * Nenhuma cor, raio ou espaço fora desta lista deve aparecer nos componentes.
+ */
+:root {
+  /* Paleta bruta */
+  --smt-color-primary: #003249;
+  --smt-color-primary-dark: #007ea7;
+  --smt-color-surface-tint: #80ced7;
+  --smt-color-surface-tint-alt: #9ad1d4;
+  --smt-color-surface-tint-light: #ccdbdc;
+  --smt-color-background: #f1f1f3;
+  --smt-color-border: #e3e3e3;
+  --smt-color-icon: #757575;
+  --smt-color-white: #ffffff;
+  --smt-color-accent-red: #b02a2a;
+  --smt-color-fase-verde: #6fcc69;
+  --smt-color-fase-amarelo: #ffc300;
+
+  /* Aliases semânticos */
+  --smt-color-text-title: var(--smt-color-primary);
+  --smt-color-text-primary: var(--smt-color-primary);
+  --smt-color-text-dark: var(--smt-color-primary-dark);
+  --smt-color-text-secondary: var(--smt-color-icon);
+  --smt-input-border-color: #757575;
+  --smt-placeholder-color: #595959;
+
+  /* Tipografia */
+  --smt-font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --smt-font-size-5xl: 2.75rem; /* numeral */
+  --smt-font-size-6xl: 3.375rem; /* display-xl */
+
+  /* Espaço: tudo é múltiplo de 8 */
+  --smt-space-1: 8px;
+  --smt-space-2: 16px;
+  --smt-space-3: 24px;
+  --smt-space-4: 32px;
+  --smt-space-5: 40px;
+  --smt-space-6: 48px;
+  --smt-space-8: 64px;
+  --smt-space-10: 80px;
+  --smt-space-12: 96px;
+
+  /* Raio */
+  --smt-radius-sm: 8px;
+  --smt-radius-lg: 24px;
+  --smt-radius-2xl: 48px;
+  --smt-radius-full: 999px;
+
+  /* Grade: 4 colunas de 262 px com calha de 24 px */
+  --smt-grid-width: 1120px;
+  --smt-grid-gutter: 24px;
+}
